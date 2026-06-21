@@ -4,11 +4,11 @@ A modern, responsive website showcasing student accommodation with two lodge loc
 
 ##  Overview
 
-Buddy-Ops is a student accommodation website designed to present two lodge properties in an engaging, visual format. The site features video tours, image galleries, location maps, and contact information for each residence.
+Buddy-Ops is a student accommodation website designed to present two Residence  properties in an engaging, visual format. The site features video tours, image galleries, location maps, and contact information for each residence.
 
 ##  Features
 
--  **Two Lodge Listings** – Separate sections for Buddy-Ops 1 and Buddy-Ops 2
+-  **Two Residence Listings** – Separate sections for Buddy-Ops 1 and Buddy-Ops 2
 -  **Video Carousels** – Auto-playing video tours for each lodge
 -  **Masonry Image Galleries** – Beautiful grid layouts with click-to-view lightbox
 -  **Google Maps Integration** – Location maps for both properties

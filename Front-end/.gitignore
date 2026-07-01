@@ -13,3 +13,8 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Large files (optional - remove if you want to include videos)
+*.mp4
+*.mov
+*.avi

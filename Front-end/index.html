@@ -1,5 +1,4 @@
-
-<!-- Welcome to my  page --> 
+<!-- Welcome to my page -->
 
 <!DOCTYPE html>
 <html lang="en">
@@ -14,11 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
     <style>
-<<<<<<< HEAD
         /* ----- RESET & VARIABLES (NEW COLORS) ----- */
-=======
-        /* Colors and their Color Coding */
->>>>>>> 25e70dc7def776bd836f88e458b8cea14c22a04f
         * { margin:0; padding:0; box-sizing:border-box; }
         :root {
             --primary: #8cff4a;           /* Sky Blue - accent */
@@ -392,39 +387,40 @@
             transition: var(--transition);
         }
         .masonry-item:hover img { transform: scale(1.02); }
+
+        /* ----- REMOVED BLANK SPACES: Smaller caption padding ----- */
         .masonry-item .masonry-caption {
-            padding: 0.6rem 1rem 0.8rem;
-            font-size: 0.85rem;
+            padding: 0.2rem 0.5rem 0.3rem;
+            font-size: 0.75rem;
             font-weight: 500;
             color: var(--text-light);
             background: var(--bg-card);
             text-align: center;
             border-top: 1px solid var(--border-light);
         }
+        .masonry-item .masonry-caption:empty {
+            display: none;
+        }
         .masonry-item .masonry-caption i {
             color: var(--accent);
             margin-right: 6px;
         }
+
+        /* ----- REMOVED "Click to view" hint (hidden) ----- */
         .masonry-item .click-hint {
-            position: absolute;
-            top: 10px; right: 10px;
-            background: rgba(0,0,0,0.7);
-            backdrop-filter: blur(4px);
-            padding: 0.3rem 0.8rem;
-            border-radius: 30px;
-            color: #05ef15;
-            font-size: 0.7rem;
-            opacity: 0;
-            transition: var(--transition);
-            pointer-events: none;
+            display: none !important;
         }
-        .masonry-item:hover .click-hint { opacity: 1; }
+
+        /* ----- REMOVED hover counter (hidden) ----- */
+        .masonry-item .hover-counter {
+            display: none !important;
+        }
+
         .masonry-item.tall img { min-height: 320px; }
         .masonry-item.wide { grid-column: span 2; }
         @media (max-width:600px) {
             .masonry-grid { grid-template-columns: repeat(auto-fill, minmax(160px,1fr)); gap:10px; }
             .masonry-item.wide { grid-column: span 1; }
-            .masonry-item .click-hint { opacity:1; font-size:0.6rem; padding:0.2rem 0.6rem; }
         }
 
         /* ===== LIGHTBOX / MODAL ===== */
@@ -759,8 +755,8 @@
 <section class="lodge-section" id="lodge1">
     <div class="container">
         <div class="lodge-header">
-            <h2> </i> Buddy-Ops 1</h2>
-            <div class="lodge-address"> </i> 405 Cul 14 Mmabatho Unit 2</div>
+            <h2>Buddy-Ops 1</h2>
+            <div class="lodge-address">405 Cul 14 Mmabatho Unit 2</div>
         </div>
 
         <div class="video-carousel-wrapper" id="carousel1-wrapper">
@@ -777,25 +773,25 @@
 
         <div class="info-grid" id="rooms">
             <div class="info-card">
-                <h3> </i> Room Types</h3>
+                <h3>Room Types</h3>
                 <ul>
                     <li><i class="fas fa-check-circle"></i> Single Rooms</li>
                     <li><i class="fas fa-check-circle"></i> Sharing Rooms</li>
                 </ul>
                 <div style="margin-top:1rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
-                    <span class="room-tag">  </i> Private</span>
-                    <span class="room-tag">  </i> Shared</span>
+                    <span class="room-tag">Private</span>
+                    <span class="room-tag">Shared</span>
                 </div>
             </div>
             <div class="info-card">
-                <h3>   </i> Amenities</h3>
+                <h3>Amenities</h3>
                 <ul>
                     <li><i class="fas fa-wifi"></i> WiFi</li>
                     <li><i class="fas fa-couch"></i> Common Area</li>
                     <li><i class="fas fa-tshirt"></i> Laundry</li>
                     <li><i class="fas fa-utensils"></i> Kitchen</li>
                     <li><i class="fas fa-video"></i> CCTV</li>
-                    <li><i class="fas fa-camera"></i> Cameras</li>           
+                    <li><i class="fas fa-camera"></i> Cameras</li>
                     <li><i class="fas fa-shower"></i> Showers</li>
                     <li><i class="fas fa-toilet"></i> Toilets</li>
                 </ul>
@@ -805,14 +801,14 @@
         <div class="map-container">
             <iframe src="https://maps.google.com/maps?q=Buddy-Ops+1+Student+Accommodation&z=15&output=embed&hl=en" allowfullscreen loading="lazy"></iframe>
         </div>
-        <p class="text-muted mt-2">  </i> View on Google Maps</p>
+        <p class="text-muted mt-2">View on Google Maps</p>
 
         <div class="contact-person" id="contact1">
-            <div class="label"> </i> Residences Contact</div>
+            <div class="label">Residences Contact</div>
             <div class="contact-info">
-                <span><i class="fas fa-user"></i> Lebo Van Wyk </span>
-                <span><i class="fas fa-phone"></i> <a href="tel:+27761234567"> 066-318-3278  </a></span>
-                <span><i class="fas fa-envelope"></i> <a href="mailto:lodge1@buddyops.co.za"> Josephinelebo02@gmail.com </a></span>
+                <span><i class="fas fa-user"></i> Lebo Van Wyk</span>
+                <span><i class="fas fa-phone"></i> <a href="tel:+27761234567">066-318-3278</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:lodge1@buddyops.co.za">Josephinelebo02@gmail.com</a></span>
             </div>
         </div>
     </div>
@@ -824,8 +820,8 @@
 <section class="lodge-section" id="lodge2">
     <div class="container">
         <div class="lodge-header">
-            <h2>   </i> Buddy-Ops 2</h2>
-            <div class="lodge-address">  </i> 11478 Mocoseng Rd, Village</div>
+            <h2>Buddy-Ops 2</h2>
+            <div class="lodge-address">11478 Mocoseng Rd, Village</div>
         </div>
 
         <div class="video-carousel-wrapper" id="carousel2-wrapper">
@@ -842,7 +838,7 @@
 
         <div class="info-grid">
             <div class="info-card">
-                <h3> </i> Room Types</h3>
+                <h3>Room Types</h3>
                 <ul>
                     <li><i class="fas fa-check-circle"></i> Mini Bachelors</li>
                     <li><i class="fas fa-check-circle"></i> Single Rooms</li>
@@ -854,7 +850,7 @@
                 </div>
             </div>
             <div class="info-card">
-                <h3>  </i> Amenities</h3>
+                <h3>Amenities</h3>
                 <ul>
                     <li><i class="fas fa-wifi"></i> WiFi</li>
                     <li><i class="fas fa-couch"></i> Common Area</li>
@@ -872,25 +868,23 @@
         <div class="map-container">
             <iframe src="https://maps.google.com/maps?q=Buddy-Ops+2+Student+Accommodation&z=15&output=embed&hl=en" allowfullscreen loading="lazy"></iframe>
         </div>
-        <p class="text-muted mt-2"> </i> View on Google Maps</p>
+        <p class="text-muted mt-2">View on Google Maps</p>
 
         <div class="contact-person" id="contact2">
-            <div class="label"></i> Residences Contact</div>
+            <div class="label">Residences Contact</div>
             <div class="contact-info">
-                <span><i class="fas fa-user"></i> Jonathan Seshibe </span>
-                <span><i class="fas fa-phone"></i> <a href="tel:+27769876543"> 064-945-6692 </a></span>
-                <span><i class="fas fa-envelope"></i> <a href="mailto:lodge2@buddyops.co.za"> Johnathanseshibe@gmail.com  </a></span>
+                <span><i class="fas fa-user"></i> Jonathan Seshibe</span>
+                <span><i class="fas fa-phone"></i> <a href="tel:+27769876543">064-945-6692</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:lodge2@buddyops.co.za">Johnathanseshibe@gmail.com</a></span>
             </div>
         </div>
     </div>
 </section>
 
-
-
 <!-- ===== SOCIAL / FIND OUT MORE SECTION ===== -->
 <section class="container" id="social">
     <div class="social-section">
-        <h2> </i> Find Out More About Us</h2>
+        <h2>Find Out More About Us</h2>
         <p class="subtitle">Follow us on social media for updates, tours, and student life</p>
         <div class="social-links">
             <a href="https://www.tiktok.com/@buddy.ops.res?_r=1&_t=ZS-97Ll4TVz8Ge" class="tiktok" target="_blank"><i class="fab fa-tiktok"></i> <span class="social-label">TikTok</span></a>
@@ -919,7 +913,7 @@
 <footer class="footer" id="contact">
     <div class="footer-grid">
         <div>
-            <h4>  </i> BUDDY OPS</h4>
+            <h4>BUDDY OPS</h4>
             <p style="color:var(--text-muted); max-width:240px;">Your ultimate home away from home</p>
         </div>
         <div>
@@ -954,20 +948,20 @@
         // ============================================================
         const lodge1Videos = [
             { src: 'properties/buddy-ops-1/videos/single-room-tour.mp4', label: 'Single Room Tour' },
-            { src: 'properties/buddy-ops-1/videos/single-room-2-tour.mp4', label: 'Single Room  Tour' },
-            { src: 'properties/buddy-ops-1/videos/single-room-tour-3.mp4', label: 'Single Room  Tour' }
+            { src: 'properties/buddy-ops-1/videos/single-room-2-tour.mp4', label: 'Single Room Tour' },
+            { src: 'properties/buddy-ops-1/videos/single-room-tour-3.mp4', label: 'Single Room Tour' }
         ];
 
         const lodge2Videos = [
-            { src: 'properties/buddy-ops-2/videos/mini-bachelor-1-tour.mp4', label: 'Mini Bachelor ' },
-            { src: 'properties/buddy-ops-2/videos/mini-bachelor-2-tour.mp4', label: 'Mini Bachelor ' },
-            { src: 'properties/buddy-ops-2/videos/mini-bachelor-tour-6.mp4', label: 'Mini Bachelor ' },
+            { src: 'properties/buddy-ops-2/videos/mini-bachelor-1-tour.mp4', label: 'Mini Bachelor' },
+            { src: 'properties/buddy-ops-2/videos/mini-bachelor-2-tour.mp4', label: 'Mini Bachelor' },
+            { src: 'properties/buddy-ops-2/videos/mini-bachelor-tour-6.mp4', label: 'Mini Bachelor' },
             { src: 'properties/buddy-ops-2/videos/pool-tour.mp4', label: 'Pool Tour' },
-            { src: 'properties/buddy-ops-2/videos/single-room-1-tour.mp4', label: 'Single Room ' },
-            { src: 'properties/buddy-ops-2/videos/single-room-tour-2.mp4', label: 'Single Room ' },
-            { src: 'properties/buddy-ops-2/videos/single-room-tour-3.mp4', label: 'Single Room ' },
-            { src: 'properties/buddy-ops-2/videos/single-room-tour-4.mp4', label: 'Single Room ' },
-            { src: 'properties/buddy-ops-2/videos/single-room-tour-5.mp4', label: 'Single Room ' }
+            { src: 'properties/buddy-ops-2/videos/single-room-1-tour.mp4', label: 'Single Room' },
+            { src: 'properties/buddy-ops-2/videos/single-room-tour-2.mp4', label: 'Single Room' },
+            { src: 'properties/buddy-ops-2/videos/single-room-tour-3.mp4', label: 'Single Room' },
+            { src: 'properties/buddy-ops-2/videos/single-room-tour-4.mp4', label: 'Single Room' },
+            { src: 'properties/buddy-ops-2/videos/single-room-tour-5.mp4', label: 'Single Room' }
         ];
 
         // ============================================================
@@ -977,7 +971,7 @@
             { src: 'properties/buddy-ops-1/images/exterior/front-view.jpeg', caption: 'Exterior — Front View', size: 'tall' },
             { src: 'properties/buddy-ops-1/images/rooms/single-room-1.jpeg', caption: 'Single Room', size: 'wide' },
             { src: 'properties/buddy-ops-1/images/rooms/sharing-1.jpeg', caption: 'Sharing Room', size: '' },
-            { src: 'properties/buddy-ops-1/images/rooms/single-room-3.jpeg', caption: 'Single Room ', size: '' },
+            { src: 'properties/buddy-ops-1/images/rooms/single-room-3.jpeg', caption: 'Single Room', size: '' },
             { src: 'properties/buddy-ops-1/images/amenities/common-area-1.jpeg', caption: 'Common Area', size: 'wide' },
             { src: 'properties/buddy-ops-1/images/amenities/common-area-2.jpeg', caption: 'Common Area Lounge', size: '' },
             { src: 'properties/buddy-ops-1/images/amenities/kitchen-1.jpeg', caption: 'Kitchen', size: 'tall' },
@@ -989,24 +983,24 @@
         ];
 
         const lodge2Images = [
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-1.jpeg', caption: 'Exterior — View ', size: 'tall' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-2.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-3.jpeg', caption: 'Exterior — View ', size: 'wide' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-4.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-5.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-6.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-7.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-8.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-9.jpeg', caption: 'Exterior — View ', size: '' },
-            { src: 'properties/buddy-ops-2/images/exterior/outside-view-11.jpeg', caption: 'Exterior — View ', size: 'wide' },
-            { src: 'properties/buddy-ops-2/images/rooms/mini-bachelor-1.jpeg', caption: 'Mini Bachelor ', size: '' },
-            { src: 'properties/buddy-ops-2/images/rooms/mini-bachelor-2.jpeg', caption: 'Mini Bachelor ', size: 'tall' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-1.jpeg', caption: 'Exterior — View', size: 'tall' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-2.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-3.jpeg', caption: 'Exterior — View', size: 'wide' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-4.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-5.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-6.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-7.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-8.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-9.jpeg', caption: 'Exterior — View', size: '' },
+            { src: 'properties/buddy-ops-2/images/exterior/outside-view-11.jpeg', caption: 'Exterior — View', size: 'wide' },
+            { src: 'properties/buddy-ops-2/images/rooms/mini-bachelor-1.jpeg', caption: 'Mini Bachelor', size: '' },
+            { src: 'properties/buddy-ops-2/images/rooms/mini-bachelor-2.jpeg', caption: 'Mini Bachelor', size: 'tall' },
             { src: 'properties/buddy-ops-2/images/rooms/sharing-2.jpeg', caption: 'Sharing Room', size: '' },
-            { src: 'properties/buddy-ops-2/images/rooms/sharing.jpeg', caption: 'Sharing Room ', size: '' },
-            { src: 'properties/buddy-ops-2/images/rooms/single-room-1.jpeg', caption: 'Single Room ', size: 'wide' },
-            { src: 'properties/buddy-ops-2/images/rooms/single-room-2.jpeg', caption: 'Single Room ', size: '' },
-            { src: 'properties/buddy-ops-2/images/rooms/single-room-3.jpeg', caption: 'Single Room ', size: '' },
-            { src: 'properties/buddy-ops-2/images/rooms/single-room-4.jpeg', caption: 'Single Room ', size: '' }
+            { src: 'properties/buddy-ops-2/images/rooms/sharing.jpeg', caption: 'Sharing Room', size: '' },
+            { src: 'properties/buddy-ops-2/images/rooms/single-room-1.jpeg', caption: 'Single Room', size: 'wide' },
+            { src: 'properties/buddy-ops-2/images/rooms/single-room-2.jpeg', caption: 'Single Room', size: '' },
+            { src: 'properties/buddy-ops-2/images/rooms/single-room-3.jpeg', caption: 'Single Room', size: '' },
+            { src: 'properties/buddy-ops-2/images/rooms/single-room-4.jpeg', caption: 'Single Room', size: '' }
         ];
 
         // ============================================================
@@ -1137,14 +1131,15 @@
                 label.className = 'video-label';
                 label.innerHTML = `<i class="fas fa-play"></i> ${item.label || 'Video'}`;
 
-                const hoverCounter = document.createElement('div');
-                hoverCounter.className = 'hover-counter';
-                hoverCounter.textContent = `${idx + 1} / ${total}`;
+                // Removed hover counter from videos
+                // const hoverCounter = document.createElement('div');
+                // hoverCounter.className = 'hover-counter';
+                // hoverCounter.textContent = `${idx + 1} / ${total}`;
 
                 slide.appendChild(video);
                 slide.appendChild(overlay);
                 slide.appendChild(label);
-                slide.appendChild(hoverCounter);
+                // slide.appendChild(hoverCounter);
 
                 slide.addEventListener('click', function() {
                     const allItems = videos.map(v => ({ src: v.src, caption: v.label }));
@@ -1211,7 +1206,7 @@
         }
 
         // ============================================================
-        // 5. BUILD MASONRY GALLERY
+        // 5. BUILD MASONRY GALLERY (WITHOUT blank spaces)
         // ============================================================
         function buildMasonry(gridId, images) {
             const grid = document.getElementById(gridId);
@@ -1243,27 +1238,18 @@
                 img.loading = 'lazy';
                 img.onerror = function() {
                     this.style.display = 'none';
-                    const placeholder = document.createElement('div');
-                    placeholder.style.cssText =
-                        'display:flex;align-items:center;justify-content:center;min-height:120px;background:var(--bg-card);color:var(--text-muted);font-size:0.8rem;padding:1rem;text-align:center;';
-                    placeholder.textContent = `${item.caption || 'Image not found'}`;
-                    div.appendChild(placeholder);
+                    // Removed placeholder to avoid blank spaces
                 };
                 div.appendChild(img);
 
-                const hint = document.createElement('div');
-                hint.className = 'click-hint';
-                hint.innerHTML = '<i class="fas fa-expand"></i> Click to view';
-                div.appendChild(hint);
+                // REMOVED: click-hint (hidden by CSS)
+                // REMOVED: hover-counter (hidden by CSS)
 
-                const hoverCounter = document.createElement('div');
-                hoverCounter.className = 'hover-counter';
-                hoverCounter.textContent = `${idx + 1} / ${total}`;
-                div.appendChild(hoverCounter);
-
-                if (item.caption) {
+                // Only add caption if it has content and is not empty
+                if (item.caption && item.caption.trim() !== '') {
                     const cap = document.createElement('div');
                     cap.className = 'masonry-caption';
+                    cap.textContent = item.caption;
                     div.appendChild(cap);
                 }
 

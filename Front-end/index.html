@@ -651,6 +651,197 @@
             width: 100%; height: 320px; border: 0; display: block;
         }
 
+        /* ===== RATINGS & REVIEWS SECTION ===== */
+        .reviews-section {
+            padding: 3rem 0;
+            margin: 2rem 0;
+        }
+        .reviews-section .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+        .reviews-section .section-title i {
+            color: var(--accent);
+            margin-right: 12px;
+        }
+        .reviews-section .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        /* Rating Summary */
+        .rating-summary {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-light);
+        }
+        .rating-summary .big-rating {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1;
+        }
+        .rating-summary .big-rating span {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+        .rating-summary .stars-display {
+            color: #f5b700;
+            font-size: 1.4rem;
+            letter-spacing: 2px;
+        }
+        .rating-summary .total-reviews {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Review Form */
+        .review-form-container {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-light);
+        }
+        .review-form-container h3 {
+            color: #fff;
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+        .review-form-container h3 i {
+            color: var(--accent);
+            margin-right: 8px;
+        }
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        .form-group label {
+            display: block;
+            color: var(--text-light);
+            font-weight: 500;
+            margin-bottom: 0.4rem;
+            font-size: 0.9rem;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.7rem 1rem;
+            border-radius: 10px;
+            border: 1px solid var(--border-light);
+            background: var(--bg-dark);
+            color: var(--text-light);
+            font-family: var(--font);
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+        .form-stars {
+            display: flex;
+            gap: 6px;
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+        .form-stars i {
+            transition: var(--transition);
+            color: #555;
+        }
+        .form-stars i:hover,
+        .form-stars i.active {
+            color: #f5b700;
+        }
+        .form-stars i.hover {
+            color: #f5b700;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        @media (max-width:600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Reviews Grid */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .review-card {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            border: 1px solid var(--border-light);
+            transition: var(--transition);
+        }
+        .review-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-4px);
+        }
+        .review-card .review-stars {
+            color: #f5b700;
+            margin-bottom: 0.6rem;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+        }
+        .review-card .review-text {
+            color: var(--text-light);
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+        }
+        .review-card .reviewer {
+            display: flex;
+            flex-direction: column;
+        }
+        .review-card .reviewer strong {
+            color: #fff;
+            font-size: 0.95rem;
+        }
+        .review-card .reviewer .review-date {
+            color: var(--text-muted);
+            font-size: 0.75rem;
+        }
+        .review-card .review-lodge {
+            display: inline-block;
+            background: rgba(74, 158, 255, 0.15);
+            padding: 0.15rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            color: var(--accent);
+            margin-top: 0.3rem;
+        }
+        .no-reviews {
+            grid-column: 1/-1;
+            text-align: center;
+            color: var(--text-muted);
+            padding: 2rem;
+        }
+
         /* ----- FOOTER ----- */
         .footer {
             background: var(--bg-dark);
@@ -713,6 +904,7 @@
             .lightbox-content { max-width:98vw; }
             .lightbox-content img, .lightbox-content video { max-width:98vw; max-height:70vh; }
             .lightbox-close { top:-44px; width:36px; height:36px; font-size:1.2rem; }
+            .rating-summary { flex-direction: column; text-align: center; gap: 0.5rem; }
         }
     </style>
 </head>
@@ -734,6 +926,7 @@
             <li><a href="#rooms">Rooms</a></li>
             <li><a href="#gallery">Gallery</a></li>
             <li><a href="#social">Follow Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </div>
@@ -893,6 +1086,68 @@
     </div>
 </section>
 
+<!-- ===== RATINGS & REVIEWS SECTION ===== -->
+<section class="container" id="reviews">
+    <div class="reviews-section">
+        <h2 class="section-title"> </i> Student Reviews</h2>
+        <p class="section-subtitle">What's Your experience staying at our residence</p>
+
+        <!-- Rating Summary -->
+        <div class="rating-summary" id="ratingSummary">
+            <div class="big-rating">
+                <span id="avgRating">4.5</span>
+                <span>/ 5</span>
+            </div>
+            <div>
+                <div class="stars-display" id="avgStars">★★★★★</div>
+                <div class="total-reviews">Based on <span id="totalReviews">0</span> reviews</div>
+            </div>
+        </div>
+
+        <!-- Review Form -->
+        <div class="review-form-container">
+            <h3> </i> Review </h3>
+            <form id="reviewForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="reviewerName" placeholder="Enter your name" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Which Residence?</label>
+                        <select id="reviewLodge" required style="width:100%;padding:0.7rem 1rem;border-radius:10px;border:1px solid var(--border-light);background:var(--bg-dark);color:var(--text-light);font-family:var(--font);">
+                            <option value="Buddy-Ops 1">Buddy-Ops 1</option>
+                            <option value="Buddy-Ops 2">Buddy-Ops 2</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Your Rating</label>
+                    <div class="form-stars" id="formStars">
+                        <i class="far fa-star" data-value="1"></i>
+                        <i class="far fa-star" data-value="2"></i>
+                        <i class="far fa-star" data-value="3"></i>
+                        <i class="far fa-star" data-value="4"></i>
+                        <i class="far fa-star" data-value="5"></i>
+                    </div>
+                    <input type="hidden" id="ratingInput" value="0" />
+                    <span style="color:var(--text-muted);font-size:0.85rem;margin-top:0.3rem;display:block;" id="ratingMessage">Click a star to rate</span>
+                </div>
+                <div class="form-group">
+                    <label>Your Review</label>
+                    <textarea id="reviewText" rows="3" placeholder="Share your experience at Buddy-Ops..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Submit Review</button>
+            </form>
+        </div>
+
+        <!-- Reviews Display -->
+        <div class="reviews-grid" id="reviewsGrid">
+            <!-- Reviews will be loaded by JavaScript -->
+        </div>
+    </div>
+</section>
+
 <!-- ===== LIGHTBOX / MODAL ===== -->
 <div class="lightbox-overlay" id="lightbox">
     <div class="lightbox-content" id="lightboxContent">
@@ -921,6 +1176,7 @@
             <a href="#lodge1">Buddy Ops 1</a><br />
             <a href="#lodge2">Buddy Ops 2</a><br />
             <a href="#rooms">Rooms</a><br />
+            <a href="#reviews">Reviews</a><br />
             <a href="#social">Follow Us</a>
         </div>
         <div>
@@ -1131,15 +1387,9 @@
                 label.className = 'video-label';
                 label.innerHTML = `<i class="fas fa-play"></i> ${item.label || 'Video'}`;
 
-                // Removed hover counter from videos
-                // const hoverCounter = document.createElement('div');
-                // hoverCounter.className = 'hover-counter';
-                // hoverCounter.textContent = `${idx + 1} / ${total}`;
-
                 slide.appendChild(video);
                 slide.appendChild(overlay);
                 slide.appendChild(label);
-                // slide.appendChild(hoverCounter);
 
                 slide.addEventListener('click', function() {
                     const allItems = videos.map(v => ({ src: v.src, caption: v.label }));
@@ -1206,7 +1456,7 @@
         }
 
         // ============================================================
-        // 5. BUILD MASONRY GALLERY (WITHOUT blank spaces)
+        // 5. BUILD MASONRY GALLERY
         // ============================================================
         function buildMasonry(gridId, images) {
             const grid = document.getElementById(gridId);
@@ -1238,14 +1488,9 @@
                 img.loading = 'lazy';
                 img.onerror = function() {
                     this.style.display = 'none';
-                    // Removed placeholder to avoid blank spaces
                 };
                 div.appendChild(img);
 
-                // REMOVED: click-hint (hidden by CSS)
-                // REMOVED: hover-counter (hidden by CSS)
-
-                // Only add caption if it has content and is not empty
                 if (item.caption && item.caption.trim() !== '') {
                     const cap = document.createElement('div');
                     cap.className = 'masonry-caption';
@@ -1264,7 +1509,225 @@
         }
 
         // ============================================================
-        // 6. BACK TO TOP BUTTON
+        // 6. REVIEWS SYSTEM (LocalStorage)
+        // ============================================================
+        const STORAGE_KEY = 'buddyops_reviews';
+
+        // Default sample reviews
+        const defaultReviews = [
+            {
+                id: 1,
+                name: 'Thabo M.',
+                lodge: 'Buddy-Ops 1',
+                rating: 5,
+                text: 'The accommodation is amazing! Close to campus and very secure. The staff is friendly and the rooms are clean and comfortable.',
+                date: '2026-06-15'
+            },
+            {
+                id: 2,
+                name: 'Lerato S.',
+                lodge: 'Buddy-Ops 2',
+                rating: 4,
+                text: 'Great place to stay! The pool is a nice bonus and the common area is perfect for studying with friends.',
+                date: '2026-06-10'
+            },
+            {
+                id: 3,
+                name: 'Sipho K.',
+                lodge: 'Buddy-Ops 1',
+                rating: 5,
+                text: "I've been here for 6 months and I absolutely love it. The WiFi is fast, the kitchen is clean, and I feel very safe with the CCTV cameras everywhere.",
+                date: '2026-06-05'
+            }
+        ];
+
+        // Load reviews from localStorage or use defaults
+        function getReviews() {
+            try {
+                const stored = localStorage.getItem(STORAGE_KEY);
+                if (stored) {
+                    const parsed = JSON.parse(stored);
+                    if (parsed && parsed.length > 0) {
+                        return parsed;
+                    }
+                }
+            } catch (e) {
+                console.warn('Could not load reviews from localStorage');
+            }
+            // If nothing stored, save defaults and return them
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(defaultReviews));
+            return defaultReviews;
+        }
+
+        function saveReviews(reviews) {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(reviews));
+        }
+
+        function generateId() {
+            return Date.now() + Math.floor(Math.random() * 1000);
+        }
+
+        function getStarsHTML(rating) {
+            const full = Math.floor(rating);
+            const half = rating % 1 >= 0.5 ? 1 : 0;
+            let html = '';
+            for (let i = 0; i < full; i++) html += '★';
+            if (half) html += '⭐';
+            for (let i = full + half; i < 5; i++) html += '☆';
+            return html;
+        }
+
+        function renderReviews() {
+            const reviews = getReviews();
+            const grid = document.getElementById('reviewsGrid');
+            const totalReviews = document.getElementById('totalReviews');
+            const avgRating = document.getElementById('avgRating');
+            const avgStars = document.getElementById('avgStars');
+
+            // Update rating summary
+            totalReviews.textContent = reviews.length;
+
+            if (reviews.length > 0) {
+                const total = reviews.reduce((sum, r) => sum + r.rating, 0);
+                const avg = total / reviews.length;
+                avgRating.textContent = avg.toFixed(1);
+                avgStars.textContent = getStarsHTML(avg);
+            } else {
+                avgRating.textContent = '0.0';
+                avgStars.textContent = '☆☆☆☆☆';
+            }
+
+            // Render review cards
+            if (reviews.length === 0) {
+                grid.innerHTML = `<div class="no-reviews">No reviews yet. Be the first to leave a review!</div>`;
+                return;
+            }
+
+            grid.innerHTML = '';
+            // Show newest first
+            const sorted = [...reviews].reverse();
+
+            sorted.forEach(review => {
+                const card = document.createElement('div');
+                card.className = 'review-card';
+                card.innerHTML = `
+                    <div class="review-stars">${getStarsHTML(review.rating)}</div>
+                    <p class="review-text">"${review.text}"</p>
+                    <div class="reviewer">
+                        <strong>${review.name}</strong>
+                        <span class="review-date">${review.date || 'Recent'}</span>
+                        <span class="review-lodge">${review.lodge || 'Buddy-Ops'}</span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // ============================================================
+        // 7. REVIEW FORM HANDLING
+        // ============================================================
+        const formStars = document.querySelectorAll('#formStars i');
+        const ratingInput = document.getElementById('ratingInput');
+        const ratingMessage = document.getElementById('ratingMessage');
+        let selectedRating = 0;
+
+        formStars.forEach(star => {
+            star.addEventListener('mouseenter', function() {
+                const value = parseInt(this.dataset.value);
+                formStars.forEach(s => {
+                    if (parseInt(s.dataset.value) <= value) {
+                        s.classList.add('hover');
+                    } else {
+                        s.classList.remove('hover');
+                    }
+                });
+            });
+
+            star.addEventListener('mouseleave', function() {
+                formStars.forEach(s => s.classList.remove('hover'));
+                // Restore selected state
+                formStars.forEach(s => {
+                    if (parseInt(s.dataset.value) <= selectedRating) {
+                        s.classList.add('active');
+                    } else {
+                        s.classList.remove('active');
+                    }
+                });
+            });
+
+            star.addEventListener('click', function() {
+                selectedRating = parseInt(this.dataset.value);
+                ratingInput.value = selectedRating;
+                formStars.forEach(s => {
+                    if (parseInt(s.dataset.value) <= selectedRating) {
+                        s.classList.add('active');
+                        s.classList.remove('far');
+                        s.classList.add('fas');
+                    } else {
+                        s.classList.remove('active');
+                        s.classList.remove('fas');
+                        s.classList.add('far');
+                    }
+                });
+                ratingMessage.textContent = `You selected ${selectedRating} stars`;
+                ratingMessage.style.color = '#4a9eff';
+            });
+        });
+
+        // Form submission
+        document.getElementById('reviewForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('reviewerName').value.trim();
+            const lodge = document.getElementById('reviewLodge').value;
+            const review = document.getElementById('reviewText').value.trim();
+            const rating = parseInt(ratingInput.value);
+
+            if (rating === 0) {
+                alert('Please select a rating');
+                return;
+            }
+
+            if (!name || !review) {
+                alert('Please fill in all fields');
+                return;
+            }
+
+            const reviews = getReviews();
+            const newReview = {
+                id: generateId(),
+                name: name,
+                lodge: lodge,
+                rating: rating,
+                text: review,
+                date: new Date().toISOString().split('T')[0]
+            };
+
+            reviews.push(newReview);
+            saveReviews(reviews);
+
+            // Reset form
+            this.reset();
+            selectedRating = 0;
+            ratingInput.value = 0;
+            formStars.forEach(s => {
+                s.classList.remove('active');
+                s.classList.remove('hover');
+                s.classList.remove('fas');
+                s.classList.add('far');
+            });
+            ratingMessage.textContent = 'Click a star to rate';
+            ratingMessage.style.color = 'var(--text-muted)';
+
+            // Re-render reviews
+            renderReviews();
+
+            // Scroll to reviews
+            document.getElementById('reviews').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // ============================================================
+        // 8. BACK TO TOP BUTTON
         // ============================================================
         const backToTopBtn = document.getElementById('backToTop');
 
@@ -1281,13 +1744,16 @@
         });
 
         // ============================================================
-        // 7. INIT ALL
+        // 9. INIT ALL
         // ============================================================
         buildVideoCarousel('carousel1', 'dots1', 'counter1', lodge1Videos);
         buildVideoCarousel('carousel2', 'dots2', 'counter2', lodge2Videos);
 
         buildMasonry('masonry1', lodge1Images);
         buildMasonry('masonry2', lodge2Images);
+
+        // Render reviews on load
+        renderReviews();
 
     })();
 </script>

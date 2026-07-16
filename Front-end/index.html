@@ -651,23 +651,23 @@
             width: 100%; height: 320px; border: 0; display: block;
         }
 
-        /* ===== RATINGS & REVIEWS SECTION ===== */
-        .reviews-section {
+        /* ===== RATING SECTION (Reviews Removed) ===== */
+        .rating-section {
             padding: 3rem 0;
             margin: 2rem 0;
         }
-        .reviews-section .section-title {
+        .rating-section .section-title {
             font-size: 2rem;
             font-weight: 700;
             color: #fff;
             text-align: center;
             margin-bottom: 0.5rem;
         }
-        .reviews-section .section-title i {
+        .rating-section .section-title i {
             color: var(--accent);
             margin-right: 12px;
         }
-        .reviews-section .section-subtitle {
+        .rating-section .section-subtitle {
             text-align: center;
             color: var(--text-muted);
             margin-bottom: 2rem;
@@ -708,20 +708,24 @@
             font-size: 0.95rem;
         }
 
-        /* Review Form */
-        .review-form-container {
+        /* Rating Form */
+        .rating-form-container {
             background: var(--bg-card);
             border-radius: var(--radius);
             padding: 2rem;
             margin-bottom: 2rem;
             border: 1px solid var(--border-light);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
         }
-        .review-form-container h3 {
+        .rating-form-container h3 {
             color: #fff;
             margin-bottom: 1.5rem;
             font-size: 1.2rem;
+            text-align: center;
         }
-        .review-form-container h3 i {
+        .rating-form-container h3 i {
             color: var(--accent);
             margin-right: 8px;
         }
@@ -735,8 +739,7 @@
             margin-bottom: 0.4rem;
             font-size: 0.9rem;
         }
-        .form-group input,
-        .form-group textarea {
+        .form-group input {
             width: 100%;
             padding: 0.7rem 1rem;
             border-radius: 10px;
@@ -747,20 +750,16 @@
             transition: var(--transition);
             font-size: 0.95rem;
         }
-        .form-group input:focus,
-        .form-group textarea:focus {
+        .form-group input:focus {
             outline: none;
             border-color: var(--accent);
-        }
-        .form-group textarea {
-            resize: vertical;
-            min-height: 80px;
         }
         .form-stars {
             display: flex;
             gap: 6px;
             font-size: 1.8rem;
             cursor: pointer;
+            justify-content: center;
         }
         .form-stars i {
             transition: var(--transition);
@@ -782,64 +781,7 @@
             .form-row {
                 grid-template-columns: 1fr;
             }
-        }
-
-        /* Reviews Grid */
-        .reviews-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-        .review-card {
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            padding: 1.5rem;
-            border: 1px solid var(--border-light);
-            transition: var(--transition);
-        }
-        .review-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-4px);
-        }
-        .review-card .review-stars {
-            color: #f5b700;
-            margin-bottom: 0.6rem;
-            font-size: 0.95rem;
-            letter-spacing: 1px;
-        }
-        .review-card .review-text {
-            color: var(--text-light);
-            font-style: italic;
-            line-height: 1.6;
-            margin-bottom: 0.8rem;
-            font-size: 0.95rem;
-        }
-        .review-card .reviewer {
-            display: flex;
-            flex-direction: column;
-        }
-        .review-card .reviewer strong {
-            color: #fff;
-            font-size: 0.95rem;
-        }
-        .review-card .reviewer .review-date {
-            color: var(--text-muted);
-            font-size: 0.75rem;
-        }
-        .review-card .review-lodge {
-            display: inline-block;
-            background: rgba(74, 158, 255, 0.15);
-            padding: 0.15rem 0.8rem;
-            border-radius: 20px;
-            font-size: 0.7rem;
-            color: var(--accent);
-            margin-top: 0.3rem;
-        }
-        .no-reviews {
-            grid-column: 1/-1;
-            text-align: center;
-            color: var(--text-muted);
-            padding: 2rem;
+            .rating-summary { flex-direction: column; text-align: center; gap: 0.5rem; }
         }
 
         /* ----- FOOTER ----- */
@@ -904,7 +846,6 @@
             .lightbox-content { max-width:98vw; }
             .lightbox-content img, .lightbox-content video { max-width:98vw; max-height:70vh; }
             .lightbox-close { top:-44px; width:36px; height:36px; font-size:1.2rem; }
-            .rating-summary { flex-direction: column; text-align: center; gap: 0.5rem; }
         }
     </style>
 </head>
@@ -926,7 +867,7 @@
             <li><a href="#rooms">Rooms</a></li>
             <li><a href="#gallery">Gallery</a></li>
             <li><a href="#social">Follow Us</a></li>
-            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#rating">Rate Us</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </div>
@@ -1086,11 +1027,11 @@
     </div>
 </section>
 
-<!-- ===== RATINGS & REVIEWS SECTION ===== -->
-<section class="container" id="reviews">
-    <div class="reviews-section">
-        <h2 class="section-title"> </i> Student Reviews</h2>
-        <p class="section-subtitle">What's Your experience staying at our residence</p>
+<!-- ===== RATING SECTION (Reviews Removed) ===== -->
+<section class="container" id="rating">
+    <div class="rating-section">
+        <h2 class="section-title"><i class="fas fa-star"></i> Rate Your Stay</h2>
+        <p class="section-subtitle">Help us improve by sharing your experience</p>
 
         <!-- Rating Summary -->
         <div class="rating-summary" id="ratingSummary">
@@ -1100,14 +1041,14 @@
             </div>
             <div>
                 <div class="stars-display" id="avgStars">★★★★★</div>
-                <div class="total-reviews">Based on <span id="totalReviews">0</span> reviews</div>
+                <div class="total-reviews">Based on <span id="totalRatings">0</span> ratings</div>
             </div>
         </div>
 
-        <!-- Review Form -->
-        <div class="review-form-container">
-            <h3> </i> Review </h3>
-            <form id="reviewForm">
+        <!-- Rating Form -->
+        <div class="rating-form-container">
+            <h3><i class="fas fa-pen"></i> Rate Your Stay</h3>
+            <form id="ratingForm">
                 <div class="form-row">
                     <div class="form-group">
                         <label>Your Name</label>
@@ -1131,19 +1072,10 @@
                         <i class="far fa-star" data-value="5"></i>
                     </div>
                     <input type="hidden" id="ratingInput" value="0" />
-                    <span style="color:var(--text-muted);font-size:0.85rem;margin-top:0.3rem;display:block;" id="ratingMessage">Click a star to rate</span>
+                    <span style="color:var(--text-muted);font-size:0.85rem;margin-top:0.3rem;display:block;text-align:center;" id="ratingMessage">Click a star to rate</span>
                 </div>
-                <div class="form-group">
-                    <label>Your Review</label>
-                    <textarea id="reviewText" rows="3" placeholder="Share your experience at Buddy-Ops..." required></textarea>
-                </div>
-                <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Submit Review</button>
+                <button type="submit" class="btn-primary" style="width:100%;justify-content:center;"><i class="fas fa-paper-plane"></i> Submit Rating</button>
             </form>
-        </div>
-
-        <!-- Reviews Display -->
-        <div class="reviews-grid" id="reviewsGrid">
-            <!-- Reviews will be loaded by JavaScript -->
         </div>
     </div>
 </section>
@@ -1176,7 +1108,7 @@
             <a href="#lodge1">Buddy Ops 1</a><br />
             <a href="#lodge2">Buddy Ops 2</a><br />
             <a href="#rooms">Rooms</a><br />
-            <a href="#reviews">Reviews</a><br />
+            <a href="#rating">Rate Us</a><br />
             <a href="#social">Follow Us</a>
         </div>
         <div>
@@ -1509,14 +1441,18 @@
         }
 
         // ============================================================
-        // 6. REVIEWS SYSTEM (LocalStorage)
+        // 6. RATING SYSTEM (Reviews Removed)
         // ============================================================
-        const STORAGE_KEY = 'buddyops_reviews';
+        const STORAGE_KEY = 'buddyops_ratings';
 
-    
+        // Default ratings (sample)
+        const defaultRatings = [
+            { id: 1, name: 'Thabo M.', lodge: 'Buddy-Ops 1', rating: 5, date: '2026-06-15' },
+            { id: 2, name: 'Lerato S.', lodge: 'Buddy-Ops 2', rating: 4, date: '2026-06-10' },
+            { id: 3, name: 'Sipho K.', lodge: 'Buddy-Ops 1', rating: 5, date: '2026-06-05' }
+        ];
 
-        // Load reviews from localStorage or use defaults
-        function getReviews() {
+        function getRatings() {
             try {
                 const stored = localStorage.getItem(STORAGE_KEY);
                 if (stored) {
@@ -1526,15 +1462,14 @@
                     }
                 }
             } catch (e) {
-                console.warn('Could not load reviews from localStorage');
+                console.warn('Could not load ratings from localStorage');
             }
-            // If nothing stored, save defaults and return them
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(defaultReviews));
-            return defaultReviews;
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(defaultRatings));
+            return defaultRatings;
         }
 
-        function saveReviews(reviews) {
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(reviews));
+        function saveRatings(ratings) {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings));
         }
 
         function generateId() {
@@ -1551,54 +1486,27 @@
             return html;
         }
 
-        function renderReviews() {
-            const reviews = getReviews();
-            const grid = document.getElementById('reviewsGrid');
-            const totalReviews = document.getElementById('totalReviews');
-            const avgRating = document.getElementById('avgRating');
-            const avgStars = document.getElementById('avgStars');
+        function renderRatingSummary() {
+            const ratings = getRatings();
+            const totalSpan = document.getElementById('totalRatings');
+            const avgSpan = document.getElementById('avgRating');
+            const starsSpan = document.getElementById('avgStars');
 
-            // Update rating summary
-            totalReviews.textContent = reviews.length;
+            totalSpan.textContent = ratings.length;
 
-            if (reviews.length > 0) {
-                const total = reviews.reduce((sum, r) => sum + r.rating, 0);
-                const avg = total / reviews.length;
-                avgRating.textContent = avg.toFixed(1);
-                avgStars.textContent = getStarsHTML(avg);
+            if (ratings.length > 0) {
+                const total = ratings.reduce((sum, r) => sum + r.rating, 0);
+                const avg = total / ratings.length;
+                avgSpan.textContent = avg.toFixed(1);
+                starsSpan.textContent = getStarsHTML(avg);
             } else {
-                avgRating.textContent = '0.0';
-                avgStars.textContent = '☆☆☆☆☆';
+                avgSpan.textContent = '0.0';
+                starsSpan.textContent = '☆☆☆☆☆';
             }
-
-            // Render review cards
-            if (reviews.length === 0) {
-                grid.innerHTML = `<div class="no-reviews">No reviews yet. Be the first to leave a review!</div>`;
-                return;
-            }
-
-            grid.innerHTML = '';
-            // Show newest first
-            const sorted = [...reviews].reverse();
-
-            sorted.forEach(review => {
-                const card = document.createElement('div');
-                card.className = 'review-card';
-                card.innerHTML = `
-                    <div class="review-stars">${getStarsHTML(review.rating)}</div>
-                    <p class="review-text">"${review.text}"</p>
-                    <div class="reviewer">
-                        <strong>${review.name}</strong>
-                        <span class="review-date">${review.date || 'Recent'}</span>
-                        <span class="review-lodge">${review.lodge || 'Buddy-Ops'}</span>
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
         }
 
         // ============================================================
-        // 7. REVIEW FORM HANDLING
+        // 7. RATING FORM HANDLING
         // ============================================================
         const formStars = document.querySelectorAll('#formStars i');
         const ratingInput = document.getElementById('ratingInput');
@@ -1619,7 +1527,6 @@
 
             star.addEventListener('mouseleave', function() {
                 formStars.forEach(s => s.classList.remove('hover'));
-                // Restore selected state
                 formStars.forEach(s => {
                     if (parseInt(s.dataset.value) <= selectedRating) {
                         s.classList.add('active');
@@ -1643,18 +1550,17 @@
                         s.classList.add('far');
                     }
                 });
-                ratingMessage.textContent = `You selected ${selectedRating} stars`;
+                ratingMessage.textContent = `You rated ${selectedRating} stars`;
                 ratingMessage.style.color = '#4a9eff';
             });
         });
 
         // Form submission
-        document.getElementById('reviewForm').addEventListener('submit', function(e) {
+        document.getElementById('ratingForm').addEventListener('submit', function(e) {
             e.preventDefault();
 
             const name = document.getElementById('reviewerName').value.trim();
             const lodge = document.getElementById('reviewLodge').value;
-            const review = document.getElementById('reviewText').value.trim();
             const rating = parseInt(ratingInput.value);
 
             if (rating === 0) {
@@ -1662,23 +1568,22 @@
                 return;
             }
 
-            if (!name || !review) {
-                alert('Please fill in all fields');
+            if (!name) {
+                alert('Please enter your name');
                 return;
             }
 
-            const reviews = getReviews();
-            const newReview = {
+            const ratings = getRatings();
+            const newRating = {
                 id: generateId(),
                 name: name,
                 lodge: lodge,
                 rating: rating,
-                text: review,
                 date: new Date().toISOString().split('T')[0]
             };
 
-            reviews.push(newReview);
-            saveReviews(reviews);
+            ratings.push(newRating);
+            saveRatings(ratings);
 
             // Reset form
             this.reset();
@@ -1693,11 +1598,11 @@
             ratingMessage.textContent = 'Click a star to rate';
             ratingMessage.style.color = 'var(--text-muted)';
 
-            // Re-render reviews
-            renderReviews();
+            // Update rating summary
+            renderRatingSummary();
 
-            // Scroll to reviews
-            document.getElementById('reviews').scrollIntoView({ behavior: 'smooth' });
+            // Scroll to rating section
+            document.getElementById('rating').scrollIntoView({ behavior: 'smooth' });
         });
 
         // ============================================================
@@ -1726,8 +1631,8 @@
         buildMasonry('masonry1', lodge1Images);
         buildMasonry('masonry2', lodge2Images);
 
-        // Render reviews on load
-        renderReviews();
+        // Render rating summary on load
+        renderRatingSummary();
 
     })();
 </script>

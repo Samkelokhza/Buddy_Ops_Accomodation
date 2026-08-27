@@ -1,6 +1,6 @@
 #  Buddy-Ops Student Accommodation
 
-A modern, responsive website showcasing student accommodation with two lodge locations.
+A modern, responsive website showcasing student accommodation with Residence's in different locations.
 
 ##  Overview
 

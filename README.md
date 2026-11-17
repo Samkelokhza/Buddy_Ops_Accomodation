@@ -19,4 +19,5 @@ Buddy-Ops is a student accommodation website designed to present two Residence  
 -  **Fully Responsive**
 -  **Back to Top Button**
   **Hover Counters** 
-
+## Live Web Application 
+https://buddy-ops-accommodation.netlify.app/
